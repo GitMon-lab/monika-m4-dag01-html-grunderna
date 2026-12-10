@@ -1,1 +1,10 @@
+.DS_Store
+Thumbs.db
 modul4-test/index.html
+gridTest.html
+gridTestArea.html
+test/
+node_modules
+dist
+*.local
+.DS_Store
